@@ -24,7 +24,7 @@ website:
         text: Reproduce
     right:
       - icon: github
-        href: https://github.com/<your-github-user>/human-ai-finance-bibliometrix
+        href: https://github.com/raulmuntean007/human-ai-finance-bibliometrix
 
 format:
   html:
