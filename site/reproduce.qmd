@@ -1,0 +1,15 @@
+---
+title: "How to reproduce"
+---
+
+1. Install R ≥ 4.3, then run `Rscript install.R`.
+2. Run the Scopus query from `data/README.md`; export all records as CSV (all available
+   information) to `data/scopus.csv`. The export is not redistributed because Scopus is a
+   subscription database.
+3. Run `Rscript scripts/00_run_all.R`.
+4. Compare `results/tables/main_info.csv` with the reference values (164 documents,
+   149 sources, 463 authors, 7,020 references).
+
+Every step is a separate, commented script, so each analysis can also be run on its own.
+The R session used (package versions) is saved in `results/sessionInfo.txt`.
+Biblioshiny was used only for exploration; all reported results come from the scripts.

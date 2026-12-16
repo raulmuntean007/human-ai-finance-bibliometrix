@@ -1,0 +1,45 @@
+---
+title: "Methodology"
+---
+
+The study follows five phases: protocol, identification, screening, inclusion and bibliometric analysis.
+
+![Workflow of the investigation](../results/figures/workflow.png)
+
+## 1. Protocol and keyword matrix
+
+| Financial context | AI technology | Human–AI relation |
+|---|---|---|
+| financial markets, stocks, investors, portfolios, robo-advisors, financial advice, analysts | artificial intelligence, machine learning, algorithms, large language models | algorithm aversion and appreciation, trust, advice taking, human–AI collaboration, human-in-the-loop, over-reliance |
+
+Terms were checked against the Scopus controlled index terms (e.g. *Investments*, *Decision making*,
+*Attitude to computers*). Synonyms are joined with `OR`, concepts with `AND`; false matches
+(blockchain, smart contracts, Reliance Industries) are excluded. The full query is in
+[`data/README.md`](https://github.com/<your-github-user>/human-ai-finance-bibliometrix/blob/main/data/README.md).
+
+## 2. Identification
+
+- Database: **Scopus** (indexes both computer-science venues and finance/management journals)
+- Four iterations, from **1,630** to **256** records, all run on **11 November 2026**
+- Filters: 2015–2024; articles, conference papers, book chapters; English
+
+## 3. Screening and inclusion
+
+2 duplicates removed, 90 records outside a financial context excluded after title and
+author-keyword screening, **164** documents included (see [PRISMA](prisma.qmd)).
+
+## 4. Data quality and cleaning
+
+Abstracts, authors, affiliations, sources, years and citations are complete; cited references are
+missing for 3 documents (1.8%) and author keywords for 17 (10.4%). Keywords Plus are missing for 47%
+of the records, so all keyword analyses use **author keywords**. Spelling variants were merged into
+**15 synonym groups** (`data/synonyms.csv`; e.g. *robo-advisor* appeared in eight forms).
+
+## 5. Bibliometric analyses (R, bibliometrix)
+
+| Analysis | RQ | Script |
+|---|---|---|
+| Bradford's law, Lotka's law | RQ1 | `scripts/04_bradford_lotka.R` |
+| Thematic map, thematic evolution (2015–2020, 2021–2023, 2024) | RQ2, RQ3 | `scripts/05_thematic.R` |
+| Keyword co-occurrence (33 nodes), co-citation (42 nodes); Louvain, association normalisation | RQ2, RQ4 | `scripts/06_networks.R` |
+| Country production and collaboration | RQ5 | `scripts/07_countries.R` |

@@ -1,0 +1,73 @@
+---
+title: "Results"
+---
+
+## Main information
+
+| Indicator | Value |
+|---|---|
+| Timespan | 2015–2024 |
+| Documents | 164 |
+| Sources | 149 |
+| Annual growth rate | 37% |
+| Document average age (years) | 3.95 |
+| Average citations per document | 19.22 |
+| References | 7,020 |
+| Author keywords | 610 |
+| Authors | 463 |
+| Co-authors per document | 3.02 |
+| International co-authorship | 20.73% |
+
+## RQ1 – Core sources and authors
+
+Bradford zones contain 40, 55 and 54 sources (multiplier k = 1.18); the Kolmogorov–Smirnov test
+rejects the Bradford distribution (p = 0.0009). The most productive sources publish only 2–3
+documents. Of 463 authors, 436 (94.2%) wrote one document; Lotka's β = 4.09 (R² = 0.998).
+
+![Bradford's law](../results/figures/bradford.png)
+
+![Lotka's law](../results/figures/lotka.png)
+
+## RQ2 – Thematic map
+
+AI advice/robo-advisors/trust, ML methods, and algorithm aversion/behavioural finance are
+**basic themes** (central, weakly developed). Explainable AI borders the motor themes; portfolio
+optimisation, fraud detection and interpretability are niche themes.
+
+![Thematic map (centrality × density)](../results/figures/thematic_map.png)
+
+## RQ3 – Thematic evolution
+
+2015–2020: only technical themes (AI, machine learning). 2021–2023: algorithm aversion and
+explainable AI appear. 2024: algorithm aversion becomes the largest theme.
+
+![Thematic evolution over three periods](../results/figures/thematic_evolution.png)
+
+## RQ2 – Keyword co-occurrence
+
+33 keywords, 7 clusters. The algorithm-aversion cluster connects to the rest only through
+*artificial intelligence* and *robo-advisor*, with no direct link to the machine-learning cluster.
+
+![Keyword co-occurrence network](../results/figures/keyword_cooccurrence.png)
+
+## RQ4 – Co-citation
+
+Five schools: S1 robo-advisors in fintech, S2 algorithm aversion, S3 trust and acceptance of AI
+advisors, S4 technology acceptance theories (TAM, UTAUT), S5 portfolio optimisation. S2 is linked to
+the rest by a single edge (Dietvorst – Bigman & Gray).
+
+![Co-citation network](../results/figures/cocitation.png)
+
+## RQ5 – Countries
+
+India (38), USA (23), China (15), Germany (12), UK (11), Australia (9). 34 of 164 documents (20.7%)
+are internationally co-authored; strongest link India–USA (3); the USA is the main hub.
+
+![Country collaboration](../results/figures/country_collaboration.png)
+
+## Next step
+
+The next stage starts from the algorithm-aversion school (S2) and the 38 core human–AI studies and
+extracts the decision outcomes reported for humans, AI, and humans advised by AI.
+
+**Limitations:** one database, author keywords only, author and institution names not cleaned.

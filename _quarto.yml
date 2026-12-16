@@ -1,0 +1,32 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - site/methodology.qmd
+    - site/results.qmd
+    - site/prisma.qmd
+    - site/reproduce.qmd
+
+website:
+  title: "Human–AI Decisions in Financial Markets"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: site/methodology.qmd
+        text: Methodology
+      - href: site/results.qmd
+        text: Results
+      - href: site/prisma.qmd
+        text: PRISMA
+      - href: site/reproduce.qmd
+        text: Reproduce
+    right:
+      - icon: github
+        href: https://github.com/<your-github-user>/human-ai-finance-bibliometrix
+
+format:
+  html:
+    theme: cosmo
+    toc: true

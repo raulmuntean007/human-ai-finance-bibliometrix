@@ -1,0 +1,15 @@
+---
+title: "PRISMA 2020 flow"
+---
+
+| Stage | n |
+|---|---|
+| Records identified (Scopus, final query, 11 Nov 2026) | 256 |
+| Duplicates removed | 2 |
+| Records screened (title + author keywords) | 254 |
+| Records excluded (not a financial context) | 90 |
+| Studies included in the analysis | 164 |
+
+The table is produced by `scripts/08_prisma.R` (knitr::kable); the script also draws the official diagram with the PRISMA2020 package.
+
+![PRISMA 2020 flow diagram](../results/figures/prisma.png)

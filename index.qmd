@@ -1,0 +1,31 @@
+---
+title: "The Intellectual and Conceptual Structure of Research on Human–AI Decisions in Financial Markets"
+subtitle: "A Bibliometrix Analysis (2015–2024)"
+author: "Raul Muntean, West University of Timișoara"
+---
+
+![Visual abstract](results/figures/vga.png){fig-alt="Visual abstract of the study"}
+
+## Research question
+
+For investment decisions, does advice from an AI system, compared with a human deciding alone or
+the AI deciding alone, lead to better decisions? Before comparing outcomes, this study maps how the
+literature on the topic is structured, in order to choose the core works for the next stage.
+
+## Highlights
+
+- A bibliometrix analysis of 164 Scopus documents (2015–2024) maps human–AI investment decisions.
+- No core of journals or authors exists: 94% of authors have a single paper (Lotka β = 4.09).
+- Trust and algorithm aversion are central but under-developed (basic) themes of the field.
+- Since 2021 the focus moves from AI accuracy to how investors react; in 2024 aversion leads.
+- Of five co-citation schools, algorithm aversion is the most isolated, with only one link.
+
+## Research questions
+
+| | Question | Answer in short |
+|---|---|---|
+| RQ1 | Is there a core of sources and authors? | No: 149 sources for 164 documents, Bradford rejected, 94% one-paper authors |
+| RQ2 | Which themes structure the field? | AI advice/robo-advisors/trust and algorithm aversion are basic themes |
+| RQ3 | How did the themes evolve? | Technical before 2021, human-centred after; algorithm aversion largest in 2024 |
+| RQ4 | On which foundations does the field rely? | Five schools; algorithm aversion linked by a single edge |
+| RQ5 | How do countries collaborate? | India, USA, China lead; 20.7% international co-authorship; USA is the hub |
